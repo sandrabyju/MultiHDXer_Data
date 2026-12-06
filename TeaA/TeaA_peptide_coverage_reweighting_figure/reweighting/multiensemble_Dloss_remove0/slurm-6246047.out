@@ -1,0 +1,60 @@
+==========================================
+SLURM_JOB_ID = 6246047
+SLURM_NODELIST = cn16
+==========================================
+==========================================
+HDXer Back-Exchange Reweighting
+Job ID: 6246047
+Started at: Tue Mar 17 16:25:00 CDT 2026
+==========================================
+Parameters:
+  Gamma: 100.0
+  Base rate (stepfactor): 0.001
+  Stepfactor scaling: 1.005
+  Max iterations: 1000000
+  Output prefix: reweight_be_mcmin_gamma100.0/reweight_be_mcmin_gamma100.0_
+
+======================================================================
+HDXer Back-Exchange Reweighting with MC optimization
+======================================================================
+
+Input files:
+  Trajectory folders: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_TeAA/generate_artificial_data/calc_hdx_all/
+  Experimental file 1: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_TeAA/vary_segment/generate_segment/exp_artificial_60_closed_40_open_scaled_10.dat
+  Experimental file 2: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_TeAA/vary_segment/generate_segment/exp_artificial_40_closed_60_open_scaled_10.dat
+  Rates file: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_TeAA/generate_artificial_data/calc_hdx_all/TeaA_all_Intrinsic_rates.dat
+
+Parameters:
+  gamma = 100.0
+  stepfactor = 0.001
+  stepfactor_scaling = 1.005
+  maxiters = 1000000
+  times = [0.167, 1.0, 10.0, 60.0, 120.0]
+
+Starting reweighting...
+Contacts read
+Hbonds read
+Segments and experimental dfracs read for back-exchange mode
+
+======================================================================
+RESULTS
+======================================================================
+  Iterations: 496
+  Converged: True
+  Lambda mod 1: 7.718451e+00
+  Lambda mod 2: 7.624551e+00
+  Final MSE1: 0.000089
+  Final MSE2: 0.000091
+  Final RMSE1: 0.009435
+  Final RMSE2: 0.009562
+  Final Work1: 1.0174 kJ/mol
+  Final Work2: 2.0110 kJ/mol
+  Optimized Bc: 0.3548 (initial: 0.35)
+  Optimized Bh: 1.8698 (initial: 2.00)
+  Scale factor: 1.3473 ± 0.1164
+
+Job completed successfully!
+
+==========================================
+Job finished at: Tue Mar 17 16:33:30 CDT 2026
+==========================================
