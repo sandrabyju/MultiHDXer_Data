@@ -1,0 +1,42 @@
+==========================================
+SLURM_JOB_ID = 6334581
+SLURM_NODELIST = cn58
+==========================================
+==========================================
+HDXer Back-Exchange Reweighting
+Job ID: 6334581
+Started at: Fri Mar 27 14:32:30 CDT 2026
+==========================================
+Parameters:
+  Gamma: 100.0
+  Base rate (stepfactor): 0.001
+  Stepfactor scaling: 1.005
+  Max iterations: 1000000
+  Output prefix: reweight_nobe_mcmin_gamma100.0/reweight_nobe_mcmin_gamma100.0_
+
+======================================================================
+HDXer Back-Exchange Reweighting with MC optimization
+======================================================================
+
+Input files:
+  Trajectory folders: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_TeAA/generate_artificial_data/calc_hdx_all/
+  Experimental file 1: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_TeAA/vary_segment_6040_4060/generate_segment/exp_artificial_40_closed_60_open_20.dat
+  Rates file: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_TeAA/generate_artificial_data/calc_hdx_all/TeaA_all_Intrinsic_rates.dat
+
+Parameters:
+  gamma = 100.0
+  stepfactor = 0.001
+  stepfactor_scaling = 1.005
+  maxiters = 1000000
+  times = [0.167, 1.0, 10.0, 60.0, 120.0]
+
+Starting reweighting...
+Contacts read
+Hbonds read
+Segments and experimental dfracs read
+
+Job completed successfully!
+
+==========================================
+Job finished at: Fri Mar 27 14:39:30 CDT 2026
+==========================================
