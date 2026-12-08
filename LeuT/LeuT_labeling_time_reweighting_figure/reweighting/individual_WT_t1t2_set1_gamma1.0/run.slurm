@@ -1,0 +1,32 @@
+#!/bin/bash
+#SBATCH --job-name=leut_individual_WT_t1t2_set1_g1.0
+#SBATCH --ntasks=1
+#SBATCH --time=48:00:00
+#SBATCH --cpus-per-task=1
+#SBATCH --account=fmarinelli
+
+source ~/miniconda3/etc/profile.d/conda.sh
+conda activate MULTIHDXER_ENV
+
+trajfolders="../../inputs/grid_bw0p2_min6/set1/"
+iniweights="../../inputs/grid_bw0p2_min6/set1/grid_initial_weights.dat"
+ratefile="../../inputs/grid_bw0p2_min6/set1/LeuT_WT_Intrinsic_rates.dat"
+exptfile1="../../inputs/LeuT_WT_expt_commonsegs_t1t2.dat"
+times="0.167 1.0"
+
+gamma=1.0
+baserate=0.001
+scalefactor=1.005
+pmit=100
+maxiters=50000
+mc_refvar=0.003
+mc_equilsteps=1000
+
+outdir="reweight_WT_t1t2_gamma${gamma}"
+outprefix="${outdir}/reweight_WT_t1t2_gamma${gamma}_"
+mkdir -p $outdir
+
+export trajfolders iniweights ratefile exptfile1 times
+export gamma baserate scalefactor pmit maxiters mc_refvar mc_equilsteps outprefix
+
+python3 ../run_hdxer.py

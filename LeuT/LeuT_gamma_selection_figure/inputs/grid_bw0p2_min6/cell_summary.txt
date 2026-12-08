@@ -1,0 +1,6 @@
+bw=0.20 MIN_POP=6 kept_cells=652 dropped_cells=325 dropped_frames=736
+
+set0  frames=119264  P_OF=0.5000  OF_cells=155  IF_cells=497
+set1  frames=39966  P_OF=0.5000  OF_cells=155  IF_cells=497
+set2  frames=39759  P_OF=0.5000  OF_cells=155  IF_cells=497
+set3  frames=39539  P_OF=0.5000  OF_cells=155  IF_cells=497

@@ -1,0 +1,39 @@
+# LeuT reweighting: effect of labeling-time selection
+
+## Input (`inputs/`)
+
+- `LeuT_{WT,Y268A}_expt_commonsegs.dat` — HDX-MS deuterium fractions (0.167, 1, 10, 120 min), deuterium-loss corrected
+- `for_TD_correction{,_YA}.csv`, `make_uncorr_from_corrected.py` — raw DynamX uptake (WT, Y268A); converts the corrected data to uncorrected data (`LeuT_{WT,Y268A}_expt_commonsegs_uncorr.dat`)
+- `make_timeset_data.bash` — keeps the first 2, 3 or 4 time points (`*_{t1t2,t1t2t3,t1t2t3t4}.dat`)
+- `3TT1_protein_chainA.pdb`, `3TT3_protein_chainA.pdb`, `check_contacts_correct.py` — OF and IF X-ray structures; intracellular and extracellular Cα–Cα switching pairs (`contact_switch.csv`)
+- `coordination_traj.py` — intracellular and extracellular contacts of each MD frame (`cv_timeseries.dat`)
+- `build_cell_sets.py` — grid ensemble (bin width 0.2, cells with ≥ 6 frames) in `grid_bw0p2_min6/`: `set0` = all frames of each cell, `set1`–`set3` = every third frame of each cell (standard error). Per cell: mean contacts/H-bonds, initial weight (OF and IF equally weighted), definition (`grid_definition.dat`); intrinsic rates
+- MD trajectories, per-frame contacts/H-bonds and intrinsic rates — deposited separately on Zenodo
+
+## Run
+
+1. Make the derived inputs (from `inputs/`; MDAnalysis needed for steps 3–4):
+
+       python make_uncorr_from_corrected.py
+       bash make_timeset_data.bash
+       python check_contacts_correct.py
+       TRAJ_DIR=<trajectories> python coordination_traj.py
+       CONTACTS_DIR=<per-frame contacts/H-bonds> FORCE=1 python build_cell_sets.py
+
+2. Reweight (`reweighting/`; MC sampling of the HDX model parameters; γ = 0.5–50, plus γ = 0.1 for individual reweighting with t1t2t3t4; sets 0–3). Install multiHDXer (released separately) in a conda env named `MULTIHDXER_ENV`, then:
+
+       bash reweighting/submit_all.bash
+
+   | Run directory | Method | Data |
+   |---|---|---|
+   | `individual_{WT,Y268A}_{t1t2,t1t2t3,t1t2t3t4}_set{0-3}_gamma{γ}` | Individual reweighting (`run_hdxer.py`) | Deuterium-loss corrected |
+   | `multiensemble_{t1t2,t1t2t3,t1t2t3t4}_set{0-3}_gamma{γ}` | Multi-ensemble, WT and Y268A together (`run_multiensemble.py`; prior scale 50 for t1t2 and t1t2t3, 100 for t1t2t3t4) | Uncorrected |
+
+   t1t2 = 0.167, 1 min; t1t2t3 = 0.167, 1, 10 min; t1t2t3t4 = 0.167, 1, 10, 120 min.
+
+3. Plot: run `plotting/plot_figures.ipynb` from `plotting/`.
+
+## Output
+
+- `reweighting/*/reweight_*_gamma*/` — reweighting results, plus the Slurm log. The deposited results were made with the same settings in HDXer (`reweighting_backexchange_N`); the deposited multi-ensemble files are numbered `_0` (WT) and `_1` (Y268A), multiHDXer numbers them `_1` and `_2`.
+- `figures/LeuT_labeling_time_B_t1t2_t1t2t3_t1t2t3t4.{pdf,png}` — (B) Y268A − WT difference in ΔPopulation (IF − OF) vs γ, for t1t2, t1t2t3 and t1t2t3t4

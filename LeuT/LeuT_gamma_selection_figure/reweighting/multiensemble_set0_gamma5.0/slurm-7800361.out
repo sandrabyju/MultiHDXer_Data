@@ -1,0 +1,25 @@
+==========================================
+SLURM_JOB_ID = 7800361
+SLURM_NODELIST = cn51
+==========================================
+LeuT grid02-min6 set0 N=2 fracD t1t2 MCSAMPL prior50 (job 7800361, Wed Oct 14 21:23:42 CDT 2026)
+======================================================================
+Grid back-exchange HDXer reweighting: pooled WT+Y268A (N=2)
+  ensemble : ['/scratch/g/fmarinelli/sbyju/HDX_systems/HDX_LeuT/calc_hdx/grid_bw0p2_min6/set0']
+  targets  : ['set0/t1t2/reweight_fracD_t1t2_gamma5.0/expt_WT_t1t2.dat', 'set0/t1t2/reweight_fracD_t1t2_gamma5.0/expt_Y268A_t1t2.dat']
+  rates    : /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_LeuT/calc_hdx/grid_bw0p2_min6/set0/LeuT_WT_Intrinsic_rates.dat
+  iniweights: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_LeuT/calc_hdx/grid_bw0p2_min6/set0/grid_initial_weights.dat
+             652 grids, sum=652.0000
+  mode     : params=True mcmin=False mcsampl=True
+  scale_fact_min=1.0 scale_fact_max=-1.0
+  gamma=5.0 maxiters=50000 times=[0.167, 1.0]
+======================================================================
+Contacts read
+Hbonds read
+Segments and 2 experimental dfracs read for back-exchange mode
+
+RESULTS  iters=7299 converged=True  Bc=0.3081 Bh=2.2088
+work_0.dat last row (gamma, MSE, RMSE, work): [5.       0.006989 0.083598 0.01922  5.      ]
+work_1.dat last row (gamma, MSE, RMSE, work): [5.       0.013586 0.116557 0.02888  5.      ]
+done
+finished Wed Oct 14 21:43:26 CDT 2026

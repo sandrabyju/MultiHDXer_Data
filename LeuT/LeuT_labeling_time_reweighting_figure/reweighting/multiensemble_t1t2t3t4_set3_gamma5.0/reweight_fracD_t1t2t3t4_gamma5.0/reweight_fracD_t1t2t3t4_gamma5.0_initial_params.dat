@@ -1,0 +1,4 @@
+Temp, kT, Convergence criterion, Beta_C, Beta_H, Gamma, Update rate (step size) factor, N frames
+300.0,  2.494, 1.00e-10,  0.35,  2.00, 5.00e+00, 0.001000, 652
+Back-exchange mode enabled: n_exp=2, prior_scale=1.00e+02, scale_fact_min= 1.00, scale_fact_max=-1.00
+Effective gamma per experiment: 5.0000e+00 5.0000e+00

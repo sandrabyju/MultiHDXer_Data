@@ -1,0 +1,23 @@
+==========================================
+SLURM_JOB_ID = 7800341
+SLURM_NODELIST = cn51
+==========================================
+LeuT grid02-min6 set3 N=1 Y268A t1t2 MCSAMPL prior50 (job 7800341, Wed Oct 14 21:23:22 CDT 2026)
+======================================================================
+Grid-ensemble HDXer reweighting: pooled WT+Y268A (grid cells)
+  ensemble : ['/scratch/g/fmarinelli/sbyju/HDX_systems/HDX_LeuT/calc_hdx/grid_bw0p2_min6/set3']
+  target   : set3/t1t2/reweight_Y268A_t1t2_gamma15.0/expt_Y268A_t1t2.dat
+  rates    : /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_LeuT/calc_hdx/grid_bw0p2_min6/set3/LeuT_WT_Intrinsic_rates.dat
+  iniweights: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_LeuT/calc_hdx/grid_bw0p2_min6/set3/grid_initial_weights.dat
+             652 grids, sum=652.0000
+  mode     : params=True mcmin=False mcsampl=True
+  gamma=15.0 maxiters=50000 times=[0.167, 1.0]
+======================================================================
+Contacts read
+Hbonds read
+Segments and experimental dfracs read
+
+RESULTS  iters=8223 converged=True  Bc=0.0080 Bh=15.6576
+work.dat last row (gamma, MSE, RMSE, work): [1.50000e+01 1.31820e-02 1.14812e-01 2.48909e+00]
+done
+finished Wed Oct 14 21:32:01 CDT 2026
