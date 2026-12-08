@@ -1,0 +1,546 @@
+Command-line arguments: /scratch/g/fmarinelli/sbyju/git/HDXer/HDXer/calc_hdx.py -t /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/HDX_Ncxmj_3na_wt_sim/prot_lip/prot_lip_3na/equil_prot_lip_11_7.xtc /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/HDX_Ncxmj_3na_wt_sim/prot_lip/prot_lip_3na/equil_prot_lip_12_7.xtc /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/HDX_Ncxmj_3na_wt_sim/prot_lip/prot_lip_3na/equil_prot_lip_13_7.xtc /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/HDX_Ncxmj_3na_wt_sim/prot_lip/prot_lip_3na/equil_prot_lip_14_7.xtc /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/HDX_Ncxmj_3na_wt_sim/prot_lip/prot_lip_3na/equil_prot_lip_15_7.xtc /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/HDX_Ncxmj_3na_wt_sim/prot_lip/prot_lip_3na/equil_prot_lip_16_7.xtc /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/HDX_Ncxmj_3na_wt_sim/prot_lip/prot_lip_3na/equil_prot_lip_17_7.xtc /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/HDX_Ncxmj_3na_wt_sim/prot_lip/prot_lip_3na/equil_prot_lip_18_7.xtc -p /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/HDX_Ncxmj_3na_wt_sim/prot_lip/see_prot_lip.pdb -m BestVendruscolo -log NCX_3Na_calc_hdx.log -out NCX_3Na_ -seg /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/calc_hdx/segfile.dat -dt 0.25 2.0 20.0 -mopt { 'save_detailed' : True, 'protonly' : False, 'kint_params' : { 'Texp' : 277.15 } }
+Prolines identified at resid:
+53 67 94 159 212 255
+No oxidised cysteines (CYX) found in topology.
+N-terminus identified at: MET1
+C-terminus identified at: GLY304
+One or more of the chain termini is not a protein residue.
+This could be because you don't have chain info in your topology,
+or because ligands/waters/ions are identified as separate chains.
+Selecting termini from protein residues instead, check below:
+N-terminus identified at: MET1
+C-terminus identified at: GLY304
+Extracted HN from resids:
+MET1
+VAL2
+ILE3
+LEU4
+GLY5
+VAL6
+GLY7
+TYR8
+PHE9
+LEU10
+LEU11
+GLY12
+LEU13
+ILE14
+LEU15
+LEU16
+TYR17
+TYR18
+GLY19
+SER20
+ASP21
+TRP22
+PHE23
+VAL24
+LEU25
+GLY26
+SER27
+GLU28
+ARG29
+ILE30
+ALA31
+ARG32
+HIS33
+PHE34
+ASN35
+VAL36
+SER37
+ASN38
+PHE39
+VAL40
+ILE41
+GLY42
+ALA43
+THR44
+VAL45
+MET46
+ALA47
+ILE48
+GLY49
+THR50
+SER51
+LEU52
+GLU54
+ILE55
+LEU56
+THR57
+SER58
+ALA59
+TYR60
+ALA61
+SER62
+TYR63
+MET64
+HIS65
+ALA66
+GLY68
+ILE69
+SER70
+ILE71
+GLY72
+ASN73
+ALA74
+ILE75
+GLY76
+SER77
+CYS78
+ILE79
+CYS80
+ASN81
+ILE82
+GLY83
+LEU84
+VAL85
+LEU86
+GLY87
+LEU88
+SER89
+ALA90
+ILE91
+ILE92
+SER93
+ILE95
+ILE96
+VAL97
+ASP98
+LYS99
+ASN100
+LEU101
+GLN102
+LYS103
+ASN104
+ILE105
+LEU106
+VAL107
+TYR108
+LEU109
+LEU110
+PHE111
+VAL112
+ILE113
+PHE114
+ALA115
+ALA116
+VAL117
+ILE118
+GLY119
+ILE120
+ASP121
+GLY122
+PHE123
+SER124
+TRP125
+ILE126
+ASP127
+GLY128
+VAL129
+VAL130
+LEU131
+LEU132
+ILE133
+LEU134
+PHE135
+ILE136
+ILE137
+TYR138
+LEU139
+ARG140
+TRP141
+THR142
+VAL143
+LYS144
+ASN145
+GLY146
+SER147
+ALA148
+GLU149
+ILE150
+GLU151
+GLU152
+ASN153
+ASN154
+ASP155
+LYS156
+ASN157
+ASN158
+SER160
+VAL161
+VAL162
+PHE163
+SER164
+LEU165
+VAL166
+LEU167
+LEU168
+ILE169
+ILE170
+GLY171
+LEU172
+ILE173
+GLY174
+VAL175
+LEU176
+VAL177
+GLY178
+ALA179
+GLU180
+LEU181
+PHE182
+VAL183
+ASP184
+GLY185
+ALA186
+LYS187
+LYS188
+ILE189
+ALA190
+LEU191
+ALA192
+LEU193
+ASP194
+ILE195
+SER196
+ASP197
+LYS198
+VAL199
+ILE200
+GLY201
+PHE202
+THR203
+LEU204
+VAL205
+ALA206
+PHE207
+GLY208
+THR209
+SER210
+LEU211
+GLU213
+LEU214
+MET215
+VAL216
+SER217
+LEU218
+ALA219
+ALA220
+ALA221
+LYS222
+ARG223
+ASN224
+LEU225
+GLY226
+GLY227
+MET228
+VAL229
+LEU230
+GLY231
+ASN232
+VAL233
+ILE234
+GLY235
+SER236
+ASN237
+ILE238
+ALA239
+ASP240
+ILE241
+GLY242
+GLY243
+ALA244
+LEU245
+ALA246
+VAL247
+GLY248
+SER249
+LEU250
+PHE251
+MET252
+HIS253
+LEU254
+ALA256
+GLU257
+ASN258
+VAL259
+GLN260
+MET261
+ALA262
+VAL263
+LEU264
+VAL265
+ILE266
+MET267
+SER268
+LEU269
+LEU270
+LEU271
+TYR272
+LEU273
+PHE274
+ALA275
+LYS276
+TYR277
+SER278
+LYS279
+ILE280
+GLY281
+ARG282
+TRP283
+GLN284
+GLY285
+ILE286
+LEU287
+PHE288
+LEU289
+ALA290
+LEU291
+TYR292
+ILE293
+ILE294
+ALA295
+ILE296
+ALA297
+SER298
+LEU299
+ARG300
+MET301
+GLY302
+GLY303
+GLY304
+GLY304
+Prolines identified at resid:
+53 67 94 159 212 255
+Residue GLY304 is defined as a C-terminus but has no atom O or OXT, is this correct?
+Residue CT304 is defined as a C-terminus but has no atom O or OXT, is this correct?
+Saved cache to file NCX_3Na_results.pkl
+Chain indices NOT read from segments file - segment averaging will be performed on first chain
+Total frames divisible by: 1 11 13 143 241 2651 3133,
+Evaluating standard error in total PF at these windows.
+Now converting residue numbers to indices for segment averaging:
+Skipping residue: CT304, not a protein residue
+Skipping residue: POP1, not a protein residue
+Skipping residue: POP2, not a protein residue
+Skipping residue: POP3, not a protein residue
+Skipping residue: POP4, not a protein residue
+Skipping residue: POP5, not a protein residue
+Skipping residue: POP6, not a protein residue
+Skipping residue: POP7, not a protein residue
+Skipping residue: POP8, not a protein residue
+Skipping residue: POP9, not a protein residue
+Skipping residue: POP10, not a protein residue
+Skipping residue: POP11, not a protein residue
+Skipping residue: POP12, not a protein residue
+Skipping residue: POP13, not a protein residue
+Skipping residue: POP14, not a protein residue
+Skipping residue: POP15, not a protein residue
+Skipping residue: POP16, not a protein residue
+Skipping residue: POP17, not a protein residue
+Skipping residue: POP18, not a protein residue
+Skipping residue: POP19, not a protein residue
+Skipping residue: POP20, not a protein residue
+Skipping residue: POP21, not a protein residue
+Skipping residue: POP22, not a protein residue
+Skipping residue: POP23, not a protein residue
+Skipping residue: POP24, not a protein residue
+Skipping residue: POP25, not a protein residue
+Skipping residue: POP26, not a protein residue
+Skipping residue: POP27, not a protein residue
+Skipping residue: POP28, not a protein residue
+Skipping residue: POP29, not a protein residue
+Skipping residue: POP30, not a protein residue
+Skipping residue: POP31, not a protein residue
+Skipping residue: POP32, not a protein residue
+Skipping residue: POP33, not a protein residue
+Skipping residue: POP34, not a protein residue
+Skipping residue: POP35, not a protein residue
+Skipping residue: POP36, not a protein residue
+Skipping residue: POP37, not a protein residue
+Skipping residue: POP38, not a protein residue
+Skipping residue: POP39, not a protein residue
+Skipping residue: POP40, not a protein residue
+Skipping residue: POP41, not a protein residue
+Skipping residue: POP42, not a protein residue
+Skipping residue: POP43, not a protein residue
+Skipping residue: POP44, not a protein residue
+Skipping residue: POP45, not a protein residue
+Skipping residue: POP46, not a protein residue
+Skipping residue: POP47, not a protein residue
+Skipping residue: POP48, not a protein residue
+Skipping residue: POP49, not a protein residue
+Skipping residue: POP50, not a protein residue
+Skipping residue: POP51, not a protein residue
+Skipping residue: POP52, not a protein residue
+Skipping residue: POP53, not a protein residue
+Skipping residue: POP54, not a protein residue
+Skipping residue: POP55, not a protein residue
+Skipping residue: POP56, not a protein residue
+Skipping residue: POP57, not a protein residue
+Skipping residue: POP58, not a protein residue
+Skipping residue: POP59, not a protein residue
+Skipping residue: POP60, not a protein residue
+Skipping residue: POP61, not a protein residue
+Skipping residue: POP62, not a protein residue
+Skipping residue: POP63, not a protein residue
+Skipping residue: POP64, not a protein residue
+Skipping residue: POP65, not a protein residue
+Skipping residue: POP66, not a protein residue
+Skipping residue: POP67, not a protein residue
+Skipping residue: POP68, not a protein residue
+Skipping residue: POP69, not a protein residue
+Skipping residue: POP70, not a protein residue
+Skipping residue: POP71, not a protein residue
+Skipping residue: POP72, not a protein residue
+Skipping residue: POP73, not a protein residue
+Skipping residue: POP74, not a protein residue
+Skipping residue: POP75, not a protein residue
+Skipping residue: POP76, not a protein residue
+Skipping residue: POP77, not a protein residue
+Skipping residue: POP78, not a protein residue
+Skipping residue: POP79, not a protein residue
+Skipping residue: POP80, not a protein residue
+Skipping residue: POP81, not a protein residue
+Skipping residue: POP82, not a protein residue
+Skipping residue: POP83, not a protein residue
+Skipping residue: POP84, not a protein residue
+Skipping residue: POP85, not a protein residue
+Skipping residue: POP86, not a protein residue
+Skipping residue: POP87, not a protein residue
+Skipping residue: POP88, not a protein residue
+Skipping residue: POP89, not a protein residue
+Skipping residue: POP90, not a protein residue
+Skipping residue: POP91, not a protein residue
+Skipping residue: POP92, not a protein residue
+Skipping residue: POP93, not a protein residue
+Skipping residue: POP94, not a protein residue
+Skipping residue: POP95, not a protein residue
+Skipping residue: POP96, not a protein residue
+Skipping residue: POP97, not a protein residue
+Skipping residue: POP98, not a protein residue
+Skipping residue: POP99, not a protein residue
+Skipping residue: POP100, not a protein residue
+Skipping residue: POP101, not a protein residue
+Skipping residue: POP102, not a protein residue
+Skipping residue: POP103, not a protein residue
+Skipping residue: POP104, not a protein residue
+Skipping residue: POP105, not a protein residue
+Skipping residue: POP106, not a protein residue
+Skipping residue: POP107, not a protein residue
+Skipping residue: POP108, not a protein residue
+Skipping residue: POP109, not a protein residue
+Skipping residue: POP110, not a protein residue
+Skipping residue: POP111, not a protein residue
+Skipping residue: POP112, not a protein residue
+Skipping residue: POP113, not a protein residue
+Skipping residue: POP114, not a protein residue
+Skipping residue: POP115, not a protein residue
+Skipping residue: POP116, not a protein residue
+Skipping residue: POP117, not a protein residue
+Skipping residue: POP118, not a protein residue
+Skipping residue: POP119, not a protein residue
+Skipping residue: POP120, not a protein residue
+Skipping residue: POP121, not a protein residue
+Skipping residue: POP122, not a protein residue
+Skipping residue: POP123, not a protein residue
+Skipping residue: POP124, not a protein residue
+Skipping residue: POP125, not a protein residue
+Skipping residue: POP126, not a protein residue
+Skipping residue: POP127, not a protein residue
+Skipping residue: POP128, not a protein residue
+Skipping residue: POP129, not a protein residue
+Skipping residue: POP130, not a protein residue
+Skipping residue: POP131, not a protein residue
+Skipping residue: POP132, not a protein residue
+Skipping residue: POP133, not a protein residue
+Skipping residue: POP134, not a protein residue
+Skipping residue: POP135, not a protein residue
+Skipping residue: POP136, not a protein residue
+Skipping residue: POP137, not a protein residue
+Skipping residue: POP138, not a protein residue
+Skipping residue: POP139, not a protein residue
+Skipping residue: POP140, not a protein residue
+Skipping residue: POP141, not a protein residue
+Skipping residue: POP142, not a protein residue
+Skipping residue: POP143, not a protein residue
+Skipping residue: POP144, not a protein residue
+Skipping residue: POP145, not a protein residue
+Skipping residue: POP146, not a protein residue
+Skipping residue: POP147, not a protein residue
+Skipping residue: POP148, not a protein residue
+Skipping residue: POP149, not a protein residue
+Skipping residue: POP150, not a protein residue
+Skipping residue: POP151, not a protein residue
+Skipping residue: POP152, not a protein residue
+Skipping residue: POP153, not a protein residue
+Skipping residue: POP154, not a protein residue
+Skipping residue: POP155, not a protein residue
+Skipping residue: POP156, not a protein residue
+Skipping residue: POP157, not a protein residue
+Skipping residue: POP158, not a protein residue
+Skipping residue: POP159, not a protein residue
+Skipping residue: POP160, not a protein residue
+Skipping residue: POP161, not a protein residue
+Skipping residue: POP162, not a protein residue
+Skipping residue: POP163, not a protein residue
+Skipping residue: POP164, not a protein residue
+Skipping residue: POP165, not a protein residue
+Skipping residue: POP166, not a protein residue
+Skipping residue: POP167, not a protein residue
+Skipping residue: POP168, not a protein residue
+Skipping residue: POP169, not a protein residue
+Skipping residue: POP170, not a protein residue
+Skipping residue: POP171, not a protein residue
+Skipping residue: POP172, not a protein residue
+Skipping residue: POP173, not a protein residue
+Skipping residue: POP174, not a protein residue
+Skipping residue: POP175, not a protein residue
+Skipping residue: POP176, not a protein residue
+Skipping residue: POP177, not a protein residue
+Skipping residue: POP178, not a protein residue
+Skipping residue: POP179, not a protein residue
+Skipping residue: POP180, not a protein residue
+Skipping residue: POP181, not a protein residue
+Skipping residue: POP182, not a protein residue
+Skipping residue: POP183, not a protein residue
+Skipping residue: POP184, not a protein residue
+Skipping residue: POP185, not a protein residue
+Skipping residue: POP186, not a protein residue
+Skipping residue: POP187, not a protein residue
+Skipping residue: POP188, not a protein residue
+Skipping residue: POP189, not a protein residue
+Skipping residue: POP190, not a protein residue
+Skipping residue: POP191, not a protein residue
+Skipping residue: POP192, not a protein residue
+Skipping residue: POP193, not a protein residue
+Skipping residue: POP194, not a protein residue
+Skipping residue: POP195, not a protein residue
+Skipping residue: POP196, not a protein residue
+Skipping residue: POP197, not a protein residue
+Skipping residue: POP198, not a protein residue
+Skipping residue: POP199, not a protein residue
+Skipping residue: POP200, not a protein residue
+Skipping residue: POP201, not a protein residue
+Skipping residue: POP202, not a protein residue
+Skipping residue: POP203, not a protein residue
+Skipping residue: POP204, not a protein residue
+Skipping residue: POP205, not a protein residue
+Skipping residue: POP206, not a protein residue
+Skipping residue: POP207, not a protein residue
+Skipping residue: POP208, not a protein residue
+Chain indices NOT read from segments file - segment averaging will be performed on first chain
+'Skip_first' is set. Not including residue VAL40 in averaging for segment 40-46, chain idx 0.
+'Skip_first' is set. Not including residue ALA47 in averaging for segment 47-59, chain idx 0.
+'Skip_first' is set. Not including residue PRO53 in averaging for segment 53-59, chain idx 0.
+'Skip_first' is set. Not including residue ASP194 in averaging for segment 194-204, chain idx 0.
+'Skip_first' is set. Not including residue THR203 in averaging for segment 203-214, chain idx 0.
+'Skip_first' is set. Not including residue VAL205 in averaging for segment 205-214, chain idx 0.
+'Skip_first' is set. Not including residue MET215 in averaging for segment 215-230, chain idx 0.
+'Skip_first' is set. Not including residue MET215 in averaging for segment 215-237, chain idx 0.
+'Skip_first' is set. Not including residue ALA219 in averaging for segment 219-250, chain idx 0.
+'Skip_first' is set. Not including residue ILE238 in averaging for segment 238-245, chain idx 0.
+'Skip_first' is set. Not including residue ILE238 in averaging for segment 238-250, chain idx 0.
+'Skip_first' is set. Not including residue VAL259 in averaging for segment 259-264, chain idx 0.
+Segment averaging complete.
+Saved cache to file NCX_3Na_analysis.pkl
+Available plots manually overriden for plots:  
