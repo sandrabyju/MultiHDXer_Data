@@ -1,0 +1,15 @@
+==========================================
+SLURM_JOB_ID = 7147277
+SLURM_NODELIST = cn60
+==========================================
+==========================================
+calc_hdx on LeuT simulations
+Job ID: 7147277   host: cn60.cluster.local   start: Sat Jul 11 11:36:18 CDT 2026
+==========================================
+
+---- WT ----------------------------------------------
+  outdir: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_LeuT/calc_hdx/WT
+  top:    /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_LeuT/trajectory/LeuT_WT_protonly.psf
+  dcds:   /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_LeuT/trajectory/LeuT_WT_protonly_run1.dcd /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_LeuT/trajectory/LeuT_WT_protonly_run2.dcd /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_LeuT/trajectory/LeuT_WT_protonly_run3.dcd
+/var/spool/slurmd/job7147277/slurm_script: line 54: 1006816 Killed                  python "$CALC_HDX" -t "${DCDS[@]}" -p "$PSF" -m "$METHOD" -log "${sys}_calc_hdx.log" -out "${sys}_" -seg "$SEGFILE" -exp "$EXPFILE" -dt $TIMES -mopt "$MOPT"
+[2026-07-11T11:36:47.753] error: Detected 1 oom_kill event in StepId=7147277.batch. Some of the step tasks have been OOM Killed.

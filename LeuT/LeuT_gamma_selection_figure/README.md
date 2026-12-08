@@ -8,7 +8,9 @@
 - `3TT1_protein_chainA.pdb`, `3TT3_protein_chainA.pdb`, `check_contacts_correct.py` — OF and IF X-ray structures; intracellular and extracellular Cα–Cα switching pairs (`contact_switch.csv`)
 - `coordination_traj.py` — intracellular and extracellular contacts of each MD frame (`cv_timeseries.dat`)
 - `build_cell_sets.py` — grid ensemble (bin width 0.2, cells with ≥ 6 frames) in `grid_bw0p2_min6/`: `set0` = all frames of each cell (used here; `set1`–`set3` are also made by the script but not used). Per cell: mean contacts/H-bonds, initial weight (OF and IF equally weighted), definition (`grid_definition.dat`); intrinsic rates
-- MD trajectories, per-frame contacts/H-bonds and intrinsic rates — deposited separately on Zenodo
+- `calc_hdx_combined.tar.gz` — per-residue HDX contacts and H-bonds of every MD frame (`Contacts_chain_0_res_*.tmp`, `Hbonds_chain_0_res_*.tmp`; 82 residues, 120,000 frames: WT then Y268A) and intrinsic rates (`LeuT_{WT,Y268A}_Intrinsic_rates.dat`); unpacks to `calc_hdx_combined/`
+- `calc_hdx/` — how `calc_hdx_combined` was made: HDXer `calc_hdx.py` (Best–Vendruscolo model) run on the WT and Y268A trajectories (`run.slurm`, segments `LeuT_common_segs.txt`, Slurm logs `calchdx_LeuT_*.out`, calc_hdx logs `{WT,Y268A}_calc_hdx.log`), then WT and Y268A frames concatenated (`concatenate_combined.slurm`). The scripts are as run, with the cluster paths
+- MD trajectories — deposited separately on Zenodo
 
 ## Run
 
@@ -18,7 +20,8 @@
        bash make_t1t2_data.bash
        python check_contacts_correct.py
        TRAJ_DIR=<trajectories> python coordination_traj.py
-       CONTACTS_DIR=<per-frame contacts/H-bonds> FORCE=1 python build_cell_sets.py
+       tar -xzf calc_hdx_combined.tar.gz
+       CONTACTS_DIR=calc_hdx_combined FORCE=1 python build_cell_sets.py
 
 2. Reweight (`reweighting/`; multi-ensemble, WT and Y268A together, `run_multiensemble.py`; uncorrected 0.167 and 1 min data; MC sampling of the HDX model parameters; prior scale 50; set0; γ = 1–100). Install multiHDXer (released separately) in a conda env named `MULTIHDXER_ENV`, then:
 

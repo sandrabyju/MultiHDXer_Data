@@ -1,0 +1,89 @@
+==========================================
+SLURM_JOB_ID = 7146575
+SLURM_NODELIST = cn13
+==========================================
+==========================================
+calc_hdx on LeuT simulations
+Job ID: 7146575   host: cn13.cluster.local   start: Fri Jul 10 15:57:38 CDT 2026
+==========================================
+
+---- WT ----------------------------------------------
+  outdir: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_LeuT/calc_hdx/WT
+  top:    /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_LeuT/trajectory/LeuT_WT_protonly.psf
+  dcds:   /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_LeuT/trajectory/LeuT_WT_protonly_run1.dcd /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_LeuT/trajectory/LeuT_WT_protonly_run2.dcd /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_LeuT/trajectory/LeuT_WT_protonly_run3.dcd
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Traceback (most recent call last):
+  File "/scratch/g/fmarinelli/sbyju/git/HDXer/HDXer/calc_hdx.py", line 236, in <module>
+    plots.run()
+  File "/scratch/g/fmarinelli/sbyju/git/HDXer/HDXer/analysis.py", line 1173, in run
+    self._funcdict[key]()
+  File "/scratch/g/fmarinelli/sbyju/git/HDXer/HDXer/analysis.py", line 868, in df_convergence
+    currfig = _plot_df_convergence(self.results.segfracs[:,i,:],
+  File "/scratch/g/fmarinelli/sbyju/git/HDXer/HDXer/analysis.py", line 852, in _plot_df_convergence
+    l = ax.plot(xs, cumul_fracs[:, timeidx], label="Time %s min, blocks +/- std. err." % self.results.params['times'][timeidx])
+  File "/home/sbyju/miniconda3/envs/HDXER_ENV/lib/python3.8/site-packages/matplotlib/axes/_axes.py", line 1688, in plot
+    lines = [*self._get_lines(*args, data=data, **kwargs)]
+  File "/home/sbyju/miniconda3/envs/HDXER_ENV/lib/python3.8/site-packages/matplotlib/axes/_base.py", line 311, in __call__
+    yield from self._plot_args(
+  File "/home/sbyju/miniconda3/envs/HDXER_ENV/lib/python3.8/site-packages/matplotlib/axes/_base.py", line 504, in _plot_args
+    raise ValueError(f"x and y must have same first dimension, but "
+ValueError: x and y must have same first dimension, but have shapes (60,) and (22,)
