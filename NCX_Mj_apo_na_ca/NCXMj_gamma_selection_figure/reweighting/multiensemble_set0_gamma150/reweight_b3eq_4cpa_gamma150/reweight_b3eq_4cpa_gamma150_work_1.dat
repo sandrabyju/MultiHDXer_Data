@@ -1,0 +1,2 @@
+# gamma, weighted MSE to target, weighted RMSE to target, work (kJ/mol by default), effective gamma (gamma * gamma_scale)
+1.5000e+02 0.002153 0.046402  0.83361 1.5000e+02 

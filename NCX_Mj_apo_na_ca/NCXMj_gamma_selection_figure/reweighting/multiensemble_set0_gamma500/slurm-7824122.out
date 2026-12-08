@@ -1,0 +1,72 @@
+==========================================
+SLURM_JOB_ID = 7824122
+SLURM_NODELIST = cn57
+==========================================
+==========================================
+HDXer Grid-Binned 3-Ens Eq-Pop Reweighting (4 deg C, protonly=False): Na/Apo/Ca
+  prior_scale=5 - t1 - split3 set0
+Job ID: 7824122
+Started at: Fri Oct 16 15:52:18 CDT 2026
+==========================================
+Parameters:
+  Set: 0 (all frames of bins with >= 6 frames)
+  Gamma: 500
+  prior_scale: 5
+  Temperature: 277.15 K
+  Times: 0.25
+  do_params: True
+  Rates file: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/calc_hdx/out_na_apo_ca_protall_binned_split3/set0/Intrinsic_rates.dat
+  Data (protonly=False): /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/calc_hdx/out_na_apo_ca_protall_binned_split3/set0
+  Exp files: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/exp_files/NCX_hdxer_input/WT_Na_fracD_t1.dat:/scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/exp_files/NCX_hdxer_input/WT_apo_fracD_t1.dat:/scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/exp_files/NCX_hdxer_input/WT_Ca_fracD_t1.dat
+  Ini weights (equal-pop, set0): /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/calc_hdx/out_na_apo_ca_protall_binned_split3/set0/eqpop_bin_weights_3ens.dat
+  Output prefix: reweight_b3eq_4cpa_gamma500/reweight_b3eq_4cpa_gamma500_
+======================================================================
+HDXer Grid-Binned Reweighting (N-Ensemble) at custom T
+======================================================================
+
+Input files:
+  Data folders: ['/scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/calc_hdx/out_na_apo_ca_protall_binned_split3/set0']
+  Experimental file 1: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/exp_files/NCX_hdxer_input/WT_Na_fracD_t1.dat
+  Experimental file 2: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/exp_files/NCX_hdxer_input/WT_apo_fracD_t1.dat
+  Experimental file 3: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/exp_files/NCX_hdxer_input/WT_Ca_fracD_t1.dat
+  Rates file: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/calc_hdx/out_na_apo_ca_protall_binned_split3/set0/Intrinsic_rates.dat
+  Initial weights: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/calc_hdx/out_na_apo_ca_protall_binned_split3/set0/eqpop_bin_weights_3ens.dat (1000 bins)
+
+Parameters:
+  gamma = 500.0
+  temp = 277.15 K  (kT = 2.3044 kJ/mol)
+  do_params = True
+  stepfactor = 0.001
+  stepfactor_scaling = 1.005
+  maxiters = 1000000
+  times = [0.25]
+  n_ensembles = 3
+  param_maxiters = 100
+  mc_refvar = 0.003
+  mc_equilsteps = 1000.0
+  prior_scale = 5.0
+  Passing iniweights to 3 ensembles
+
+Starting binned N-ensemble reweighting...
+Contacts read
+Hbonds read
+Segments and 3 experimental dfracs read for back-exchange mode
+
+======================================================================
+RESULTS
+======================================================================
+  Iterations: 5402
+  Converged: True
+  Temperature used: 277.15 K  (kT = 2.3044 kJ/mol)
+
+
+
+  Optimized Bc: 0.0990
+  Optimized Bh: 1.3396
+  Scale factor: 1.7369 +/- 1.4325
+
+Job completed successfully!
+
+==========================================
+Job finished at: Fri Oct 16 16:08:23 CDT 2026
+==========================================

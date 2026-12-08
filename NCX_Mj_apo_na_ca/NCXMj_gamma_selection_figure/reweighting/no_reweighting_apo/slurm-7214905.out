@@ -1,0 +1,62 @@
+==========================================
+SLURM_JOB_ID = 7214905
+SLURM_NODELIST = cn59
+==========================================
+==========================================
+HDXer Grid-Binned single-ens MC-sampl (no reweight, no backex): apo — prior_scale=5 — t1
+Job ID: 7214905
+Started at: Fri Jul 24 14:36:11 CDT 2026
+==========================================
+Parameters:
+  Mode: do_reweight=False do_backexchange=False do_mcsampl=True do_params=False
+  Condition: apo
+  prior_scale: 5
+  Temperature: 277.15 K
+  Times: 0.25
+  Rates file: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/calc_hdx/out_na_apo_ca_protall_binned/Intrinsic_rates.dat
+  Data (protonly=False): /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/calc_hdx/out_na_apo_ca_protall_binned
+  Exp file: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/exp_files/NCX_hdxer_input/WT_apo_fracD_t1.dat
+  Ini weights (equal-pop, fixed): /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/reweighting_final/grid_reweight_4c_protall/eqpop_bin_weights_3ens.dat
+  Output prefix: mcsampl_norw_ps5_apo/mcsampl_norw_ps5_apo_
+======================================================================
+HDXer Grid-Binned single-ensemble MC-sampl (no reweight, no backexchange)
+======================================================================
+
+Input files:
+  Data folders: ['/scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/calc_hdx/out_na_apo_ca_protall_binned']
+  Experimental file: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/exp_files/NCX_hdxer_input/WT_apo_fracD_t1.dat
+  Rates file: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/calc_hdx/out_na_apo_ca_protall_binned/Intrinsic_rates.dat
+  Initial weights: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_Ncxmj_apo_na_ca/reweighting_final/grid_reweight_4c_protall/eqpop_bin_weights_3ens.dat (1400 bins)
+
+Parameters:
+  do_reweight = False, do_backexchange = False, do_mcsampl = True, do_params = False
+  temp = 277.15 K  (kT = 2.3044 kJ/mol)
+  prior_scale = 5.0
+  param_maxiters = 100
+  mc_refvar = 0.003
+  mc_equilsteps = 1000.0
+  stepfactor = 0.001
+  stepfactor_scaling = 1.005
+  maxiters = 1000000
+  times = [0.25]
+
+Starting single-ensemble MC-sampl (no reweight, no backexchange)...
+Contacts read
+Hbonds read
+Segments and experimental dfracs read
+
+======================================================================
+RESULTS
+======================================================================
+  Iterations: 1
+  Converged: True
+  Temperature used: 277.15 K  (kT = 2.3044 kJ/mol)
+  MSE=0.020252  RMSE=0.142310
+  Sampled Bc: 0.0253
+  Sampled Bh: 4.6101
+
+Job completed successfully!
+
+==========================================
+Job finished at: Fri Jul 24 14:36:14 CDT 2026
+==========================================
