@@ -5,7 +5,7 @@ Inputs, reweighting runs, plotting notebooks and figures for the multiHDXer stud
 ## Contents
 
 | System | Folder | Figure |
-
+|---|---|---|
 | TeaA (synthetic data) | `TeaA/TeaA_reweighting_distributions_Dloss_correction_figure` | ΔRMSD distributions and deuterium-loss correction |
 | | `TeaA/TeaA_peptide_coverage_reweighting_figure` | Effect of reduced peptide coverage |
 | | `TeaA/TeaA_segment_length_reweighting_figure` | Effect of peptide-segment length |
@@ -29,7 +29,9 @@ Each reweighting folder has:
 - `plotting/plot_figures.ipynb` — makes the panels from the deposited results
 - `figures/` — the panels (PDF, PNG)
 
-The two `TeaA_states_*` folders contain only data and plotting/rendering scripts (no reweighting); see their READMEs.
+## Source data
+
+`source_data_excel/` has the plotted x–y values of every figure as Excel workbooks, one folder per figure (`Fig2`–`Fig7`, `SI_fig1`–`SI_fig6`) and one sheet per panel.
 
 ## Requirements
 
