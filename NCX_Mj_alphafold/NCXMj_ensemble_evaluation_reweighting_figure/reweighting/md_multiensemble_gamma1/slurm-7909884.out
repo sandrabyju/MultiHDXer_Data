@@ -1,0 +1,60 @@
+==========================================
+SLURM_JOB_ID = 7909884
+SLURM_NODELIST = cn37
+==========================================
+==========================================
+HDXer Back-Exchange Reweighting
+Job ID: 7909884
+Started at: Thu Oct 22 12:57:30 CDT 2026
+==========================================
+Parameters:
+  Gamma: 1.0
+  Base rate (stepfactor): 1e-06
+  Param max iterations: 1000
+  Stepfactor scaling: 1.01
+  Max iterations: 50000
+  Output prefix: reweight_be_mcsampl_gamma1.0/reweight_be_mcsampl_gamma1.0_
+
+======================================================================
+HDXer Back-Exchange Reweighting with MC optimization
+======================================================================
+
+Input files:
+  Trajectory folders: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_NCX_Mj_real_15s/input_15s/
+  Experimental file 1: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_NCX_Mj_real_15s/input_15s/hdx_wt_na_15s.dat
+  Experimental file 2: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_NCX_Mj_real_15s/input_15s/hdx_5l6_na_15s.dat
+  Rates file: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_NCX_Mj_real_15s/input_15s/Intrinsic_rates_4C.dat
+  Weights file 1: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_NCX_Mj_real_15s/input_15s/initweights.dat
+  Weights file 2: /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_NCX_Mj_real_15s/input_15s/initweights.dat
+
+Parameters:
+  gamma = 1.0
+  stepfactor = 1e-06
+  param_maxiters = 1000
+  stepfactor_scaling = 1.01
+  maxiters = 50000
+  times = [0.25]
+
+Loaded 39395 frames
+  Initial weights sum: 39395.00, 39395.00
+
+Starting reweighting...
+Contacts read
+Hbonds read
+Segments and 2 experimental dfracs read for back-exchange mode
+
+======================================================================
+RESULTS
+======================================================================
+  Iterations: 3314
+  Converged: True
+Traceback (most recent call last):
+  File "run_hdxer_backexchange.py", line 118, in <module>
+    sys.exit(main())
+  File "run_hdxer_backexchange.py", line 98, in main
+    print(f"  Lambda mod 1: {reweight_obj.runvalues['lambda_mod']:.6e}")
+KeyError: 'lambda_mod'
+
+==========================================
+Job finished at: Thu Oct 22 15:04:09 CDT 2026
+==========================================

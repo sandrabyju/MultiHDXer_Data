@@ -1,0 +1,42 @@
+==========================================
+SLURM_JOB_ID = 7718695
+SLURM_NODELIST = cn37
+==========================================
+f60: /scratch/g/fmarinelli/sbyju/HDX_alphafold3/analysis/all_f60.dcd -> /scratch/g/fmarinelli/sbyju/HDX_alphafold3/HDX/calc_hdx/f60  (start Fri Oct  2 16:01:18 CDT 2026)
+/scratch/g/fmarinelli/sbyju/git/HDXer/HDXer/dfpred.py:505: RuntimeWarning: divide by zero encountered in log
+  logerr = logf + np.log(err) + np.log(time) # sd(e^Aa) = f * sd(A) * a
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+Residue predictions complete
+f60 done: Contacts=297 Hbonds=297 frames=33350  (Fri Oct  2 16:15:43 CDT 2026)
