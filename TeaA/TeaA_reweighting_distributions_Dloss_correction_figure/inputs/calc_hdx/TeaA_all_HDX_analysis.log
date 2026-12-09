@@ -1,0 +1,632 @@
+Command-line arguments: /scratch/g/fmarinelli/sbyju/git/HDXer/HDXer/calc_hdx.py -t /scratch/g/fmarinelli/sbyju/HDX_systems/HDX_TeAA/Reproducibility_pack_v2/data/trajectories/TeaA_initial_reimaged.xtc -p TeaA_ref_closed_state.pdb -m BestVendruscolo -dt 0.167 1.0 10.0 60.0 120.0 -mopt {'save_detailed' : True} -seg TeaA_byresidue_segments.dat -out TeaA_all_ -log TeaA_all_HDX_analysis.log
+Prolines identified at resid:
+64 72 80 84 105 120 131 135 149 162 164 166 185 199 282
+No oxidised cysteines (CYX) found in topology.
+Protonated His assigned for residue 32
+Protonated His assigned for residue 111
+Protonated His assigned for residue 206
+Protonated His assigned for residue 241
+One or more of the chain termini is not a protein residue.
+This could be because you don't have chain info in your topology,
+or because ligands/waters/ions are identified as separate chains.
+Selecting termini from protein residues instead, check below:
+N-terminus identified at: ASP1
+C-terminus identified at: VAL310
+Extracted HN from resids:
+ASP1
+ASN2
+TRP3
+ARG4
+TYR5
+ALA6
+HIS7
+GLU8
+GLU9
+TYR10
+GLU11
+GLY12
+ASP13
+VAL14
+GLN15
+ASP16
+VAL17
+PHE18
+ALA19
+GLN20
+ALA21
+PHE22
+LYS23
+GLY24
+TYR25
+VAL26
+GLU27
+ASP28
+ASN29
+SER30
+ASP31
+HIS32
+THR33
+VAL34
+GLN35
+VAL36
+TYR37
+ARG38
+PHE39
+GLY40
+GLU41
+LEU42
+GLY43
+GLU44
+SER45
+ASP46
+ASP47
+ILE48
+MET49
+GLU50
+GLN51
+THR52
+GLN53
+ASN54
+GLY55
+ILE56
+LEU57
+GLN58
+PHE59
+VAL60
+ASN61
+GLN62
+SER63
+GLY65
+PHE66
+THR67
+GLY68
+SER69
+LEU70
+ILE71
+SER73
+ALA74
+GLN75
+ILE76
+PHE77
+PHE78
+ILE79
+TYR81
+LEU82
+MET83
+THR85
+ASP86
+MET87
+ASP88
+THR89
+VAL90
+LEU91
+GLU92
+PHE93
+PHE94
+ASP95
+GLU96
+SER97
+LYS98
+ALA99
+ILE100
+ASN101
+GLU102
+MET103
+PHE104
+LYS106
+LEU107
+TYR108
+ALA109
+GLU110
+HIS111
+GLY112
+LEU113
+GLU114
+LEU115
+LEU116
+LYS117
+MET118
+TYR119
+GLH121
+GLY122
+GLU123
+MET124
+VAL125
+VAL126
+THR127
+ALA128
+ASP129
+GLU130
+ILE132
+THR133
+SER134
+GLU136
+ASP137
+PHE138
+ASP139
+ASN140
+LYS141
+LYS142
+ILE143
+ARG144
+THR145
+MET146
+THR147
+ASN148
+LEU150
+LEU151
+ALA152
+GLU153
+THR154
+TYR155
+LYS156
+ALA157
+PHE158
+GLY159
+ALA160
+THR161
+THR163
+LEU165
+TRP167
+GLY168
+GLU169
+VAL170
+TYR171
+GLY172
+GLY173
+LEU174
+GLN175
+THR176
+GLY177
+ILE178
+ILE179
+ASP180
+GLY181
+GLN182
+GLU183
+ASN184
+ILE186
+PHE187
+TRP188
+ILE189
+GLU190
+SER191
+GLY192
+GLY193
+LEU194
+TYR195
+GLU196
+VAL197
+SER198
+ASN200
+LEU201
+THR202
+PHE203
+THR204
+SER205
+HIS206
+GLY207
+TRP208
+PHE209
+THR210
+THR211
+ALA212
+MET213
+MET214
+ALA215
+ASN216
+GLN217
+ASP218
+PHE219
+TYR220
+GLU221
+GLY222
+LEU223
+SER224
+GLU225
+GLU226
+ASP227
+GLN228
+GLN229
+LEU230
+VAL231
+GLN232
+ASP233
+ALA234
+ALA235
+ASP236
+ALA237
+ALA238
+TYR239
+ASP240
+HIS241
+THR242
+ILE243
+GLU244
+HIS245
+ILE246
+LYS247
+GLY248
+LEU249
+SER250
+GLU251
+GLU252
+SER253
+LEU254
+GLU255
+LYS256
+ILE257
+LYS258
+ALA259
+ALA260
+SER261
+ASP262
+GLU263
+VAL264
+THR265
+VAL266
+THR267
+ARG268
+LEU269
+ASN270
+ASP271
+GLU272
+GLN273
+ILE274
+GLN275
+ALA276
+PHE277
+LYS278
+GLU279
+ARG280
+ALA281
+GLN283
+VAL284
+GLU285
+GLU286
+LYS287
+PHE288
+ILE289
+GLU290
+MET291
+THR292
+GLY293
+GLU294
+GLN295
+GLY296
+GLN297
+GLU298
+LEU299
+LEU300
+ASP301
+GLN302
+PHE303
+LYS304
+ALA305
+ASP306
+LEU307
+LYS308
+ALA309
+VAL310
+Prolines identified at resid:
+64 72 80 84 105 120 131 135 149 162 164 166 185 199 282
+Residue VAL310 is defined as a C-terminus but has no atom O or OXT, is this correct?
+Saved cache to file TeaA_all_results.pkl
+Chain indices NOT read from segments file - segment averaging will be performed on first chain
+Total frames divisible by: 1 2 22247,
+Evaluating standard error in total PF at these windows.
+Now converting residue numbers to indices for segment averaging:
+Skipping residue: NHT311, not a protein residue
+Chain indices NOT read from segments file - segment averaging will be performed on first chain
+'Skip_first' is set. Not including residue ASP1 in averaging for segment 1-2, chain idx 0.
+'Skip_first' is set. Not including residue ASN2 in averaging for segment 2-3, chain idx 0.
+'Skip_first' is set. Not including residue TRP3 in averaging for segment 3-4, chain idx 0.
+'Skip_first' is set. Not including residue ARG4 in averaging for segment 4-5, chain idx 0.
+'Skip_first' is set. Not including residue TYR5 in averaging for segment 5-6, chain idx 0.
+'Skip_first' is set. Not including residue ALA6 in averaging for segment 6-7, chain idx 0.
+'Skip_first' is set. Not including residue HIS7 in averaging for segment 7-8, chain idx 0.
+'Skip_first' is set. Not including residue GLU8 in averaging for segment 8-9, chain idx 0.
+'Skip_first' is set. Not including residue GLU9 in averaging for segment 9-10, chain idx 0.
+'Skip_first' is set. Not including residue TYR10 in averaging for segment 10-11, chain idx 0.
+'Skip_first' is set. Not including residue GLU11 in averaging for segment 11-12, chain idx 0.
+'Skip_first' is set. Not including residue GLY12 in averaging for segment 12-13, chain idx 0.
+'Skip_first' is set. Not including residue ASP13 in averaging for segment 13-14, chain idx 0.
+'Skip_first' is set. Not including residue VAL14 in averaging for segment 14-15, chain idx 0.
+'Skip_first' is set. Not including residue GLN15 in averaging for segment 15-16, chain idx 0.
+'Skip_first' is set. Not including residue ASP16 in averaging for segment 16-17, chain idx 0.
+'Skip_first' is set. Not including residue VAL17 in averaging for segment 17-18, chain idx 0.
+'Skip_first' is set. Not including residue PHE18 in averaging for segment 18-19, chain idx 0.
+'Skip_first' is set. Not including residue ALA19 in averaging for segment 19-20, chain idx 0.
+'Skip_first' is set. Not including residue GLN20 in averaging for segment 20-21, chain idx 0.
+'Skip_first' is set. Not including residue ALA21 in averaging for segment 21-22, chain idx 0.
+'Skip_first' is set. Not including residue PHE22 in averaging for segment 22-23, chain idx 0.
+'Skip_first' is set. Not including residue LYS23 in averaging for segment 23-24, chain idx 0.
+'Skip_first' is set. Not including residue GLY24 in averaging for segment 24-25, chain idx 0.
+'Skip_first' is set. Not including residue TYR25 in averaging for segment 25-26, chain idx 0.
+'Skip_first' is set. Not including residue VAL26 in averaging for segment 26-27, chain idx 0.
+'Skip_first' is set. Not including residue GLU27 in averaging for segment 27-28, chain idx 0.
+'Skip_first' is set. Not including residue ASP28 in averaging for segment 28-29, chain idx 0.
+'Skip_first' is set. Not including residue ASN29 in averaging for segment 29-30, chain idx 0.
+'Skip_first' is set. Not including residue SER30 in averaging for segment 30-31, chain idx 0.
+'Skip_first' is set. Not including residue ASP31 in averaging for segment 31-32, chain idx 0.
+'Skip_first' is set. Not including residue HIS32 in averaging for segment 32-33, chain idx 0.
+'Skip_first' is set. Not including residue THR33 in averaging for segment 33-34, chain idx 0.
+'Skip_first' is set. Not including residue VAL34 in averaging for segment 34-35, chain idx 0.
+'Skip_first' is set. Not including residue GLN35 in averaging for segment 35-36, chain idx 0.
+'Skip_first' is set. Not including residue VAL36 in averaging for segment 36-37, chain idx 0.
+'Skip_first' is set. Not including residue TYR37 in averaging for segment 37-38, chain idx 0.
+'Skip_first' is set. Not including residue ARG38 in averaging for segment 38-39, chain idx 0.
+'Skip_first' is set. Not including residue PHE39 in averaging for segment 39-40, chain idx 0.
+'Skip_first' is set. Not including residue GLY40 in averaging for segment 40-41, chain idx 0.
+'Skip_first' is set. Not including residue GLU41 in averaging for segment 41-42, chain idx 0.
+'Skip_first' is set. Not including residue LEU42 in averaging for segment 42-43, chain idx 0.
+'Skip_first' is set. Not including residue GLY43 in averaging for segment 43-44, chain idx 0.
+'Skip_first' is set. Not including residue GLU44 in averaging for segment 44-45, chain idx 0.
+'Skip_first' is set. Not including residue SER45 in averaging for segment 45-46, chain idx 0.
+'Skip_first' is set. Not including residue ASP46 in averaging for segment 46-47, chain idx 0.
+'Skip_first' is set. Not including residue ASP47 in averaging for segment 47-48, chain idx 0.
+'Skip_first' is set. Not including residue ILE48 in averaging for segment 48-49, chain idx 0.
+'Skip_first' is set. Not including residue MET49 in averaging for segment 49-50, chain idx 0.
+'Skip_first' is set. Not including residue GLU50 in averaging for segment 50-51, chain idx 0.
+'Skip_first' is set. Not including residue GLN51 in averaging for segment 51-52, chain idx 0.
+'Skip_first' is set. Not including residue THR52 in averaging for segment 52-53, chain idx 0.
+'Skip_first' is set. Not including residue GLN53 in averaging for segment 53-54, chain idx 0.
+'Skip_first' is set. Not including residue ASN54 in averaging for segment 54-55, chain idx 0.
+'Skip_first' is set. Not including residue GLY55 in averaging for segment 55-56, chain idx 0.
+'Skip_first' is set. Not including residue ILE56 in averaging for segment 56-57, chain idx 0.
+'Skip_first' is set. Not including residue LEU57 in averaging for segment 57-58, chain idx 0.
+'Skip_first' is set. Not including residue GLN58 in averaging for segment 58-59, chain idx 0.
+'Skip_first' is set. Not including residue PHE59 in averaging for segment 59-60, chain idx 0.
+'Skip_first' is set. Not including residue VAL60 in averaging for segment 60-61, chain idx 0.
+'Skip_first' is set. Not including residue ASN61 in averaging for segment 61-62, chain idx 0.
+'Skip_first' is set. Not including residue GLN62 in averaging for segment 62-63, chain idx 0.
+'Skip_first' is set. Not including residue SER63 in averaging for segment 63-64, chain idx 0.
+'Skip_first' is set. Not including residue PRO64 in averaging for segment 64-65, chain idx 0.
+'Skip_first' is set. Not including residue GLY65 in averaging for segment 65-66, chain idx 0.
+'Skip_first' is set. Not including residue PHE66 in averaging for segment 66-67, chain idx 0.
+'Skip_first' is set. Not including residue THR67 in averaging for segment 67-68, chain idx 0.
+'Skip_first' is set. Not including residue GLY68 in averaging for segment 68-69, chain idx 0.
+'Skip_first' is set. Not including residue SER69 in averaging for segment 69-70, chain idx 0.
+'Skip_first' is set. Not including residue LEU70 in averaging for segment 70-71, chain idx 0.
+'Skip_first' is set. Not including residue ILE71 in averaging for segment 71-72, chain idx 0.
+'Skip_first' is set. Not including residue PRO72 in averaging for segment 72-73, chain idx 0.
+'Skip_first' is set. Not including residue SER73 in averaging for segment 73-74, chain idx 0.
+'Skip_first' is set. Not including residue ALA74 in averaging for segment 74-75, chain idx 0.
+'Skip_first' is set. Not including residue GLN75 in averaging for segment 75-76, chain idx 0.
+'Skip_first' is set. Not including residue ILE76 in averaging for segment 76-77, chain idx 0.
+'Skip_first' is set. Not including residue PHE77 in averaging for segment 77-78, chain idx 0.
+'Skip_first' is set. Not including residue PHE78 in averaging for segment 78-79, chain idx 0.
+'Skip_first' is set. Not including residue ILE79 in averaging for segment 79-80, chain idx 0.
+'Skip_first' is set. Not including residue PRO80 in averaging for segment 80-81, chain idx 0.
+'Skip_first' is set. Not including residue TYR81 in averaging for segment 81-82, chain idx 0.
+'Skip_first' is set. Not including residue LEU82 in averaging for segment 82-83, chain idx 0.
+'Skip_first' is set. Not including residue MET83 in averaging for segment 83-84, chain idx 0.
+'Skip_first' is set. Not including residue PRO84 in averaging for segment 84-85, chain idx 0.
+'Skip_first' is set. Not including residue THR85 in averaging for segment 85-86, chain idx 0.
+'Skip_first' is set. Not including residue ASP86 in averaging for segment 86-87, chain idx 0.
+'Skip_first' is set. Not including residue MET87 in averaging for segment 87-88, chain idx 0.
+'Skip_first' is set. Not including residue ASP88 in averaging for segment 88-89, chain idx 0.
+'Skip_first' is set. Not including residue THR89 in averaging for segment 89-90, chain idx 0.
+'Skip_first' is set. Not including residue VAL90 in averaging for segment 90-91, chain idx 0.
+'Skip_first' is set. Not including residue LEU91 in averaging for segment 91-92, chain idx 0.
+'Skip_first' is set. Not including residue GLU92 in averaging for segment 92-93, chain idx 0.
+'Skip_first' is set. Not including residue PHE93 in averaging for segment 93-94, chain idx 0.
+'Skip_first' is set. Not including residue PHE94 in averaging for segment 94-95, chain idx 0.
+'Skip_first' is set. Not including residue ASP95 in averaging for segment 95-96, chain idx 0.
+'Skip_first' is set. Not including residue GLU96 in averaging for segment 96-97, chain idx 0.
+'Skip_first' is set. Not including residue SER97 in averaging for segment 97-98, chain idx 0.
+'Skip_first' is set. Not including residue LYS98 in averaging for segment 98-99, chain idx 0.
+'Skip_first' is set. Not including residue ALA99 in averaging for segment 99-100, chain idx 0.
+'Skip_first' is set. Not including residue ILE100 in averaging for segment 100-101, chain idx 0.
+'Skip_first' is set. Not including residue ASN101 in averaging for segment 101-102, chain idx 0.
+'Skip_first' is set. Not including residue GLU102 in averaging for segment 102-103, chain idx 0.
+'Skip_first' is set. Not including residue MET103 in averaging for segment 103-104, chain idx 0.
+'Skip_first' is set. Not including residue PHE104 in averaging for segment 104-105, chain idx 0.
+'Skip_first' is set. Not including residue PRO105 in averaging for segment 105-106, chain idx 0.
+'Skip_first' is set. Not including residue LYS106 in averaging for segment 106-107, chain idx 0.
+'Skip_first' is set. Not including residue LEU107 in averaging for segment 107-108, chain idx 0.
+'Skip_first' is set. Not including residue TYR108 in averaging for segment 108-109, chain idx 0.
+'Skip_first' is set. Not including residue ALA109 in averaging for segment 109-110, chain idx 0.
+'Skip_first' is set. Not including residue GLU110 in averaging for segment 110-111, chain idx 0.
+'Skip_first' is set. Not including residue HIS111 in averaging for segment 111-112, chain idx 0.
+'Skip_first' is set. Not including residue GLY112 in averaging for segment 112-113, chain idx 0.
+'Skip_first' is set. Not including residue LEU113 in averaging for segment 113-114, chain idx 0.
+'Skip_first' is set. Not including residue GLU114 in averaging for segment 114-115, chain idx 0.
+'Skip_first' is set. Not including residue LEU115 in averaging for segment 115-116, chain idx 0.
+'Skip_first' is set. Not including residue LEU116 in averaging for segment 116-117, chain idx 0.
+'Skip_first' is set. Not including residue LYS117 in averaging for segment 117-118, chain idx 0.
+'Skip_first' is set. Not including residue MET118 in averaging for segment 118-119, chain idx 0.
+'Skip_first' is set. Not including residue TYR119 in averaging for segment 119-120, chain idx 0.
+'Skip_first' is set. Not including residue PRO120 in averaging for segment 120-121, chain idx 0.
+'Skip_first' is set. Not including residue GLH121 in averaging for segment 121-122, chain idx 0.
+'Skip_first' is set. Not including residue GLY122 in averaging for segment 122-123, chain idx 0.
+'Skip_first' is set. Not including residue GLU123 in averaging for segment 123-124, chain idx 0.
+'Skip_first' is set. Not including residue MET124 in averaging for segment 124-125, chain idx 0.
+'Skip_first' is set. Not including residue VAL125 in averaging for segment 125-126, chain idx 0.
+'Skip_first' is set. Not including residue VAL126 in averaging for segment 126-127, chain idx 0.
+'Skip_first' is set. Not including residue THR127 in averaging for segment 127-128, chain idx 0.
+'Skip_first' is set. Not including residue ALA128 in averaging for segment 128-129, chain idx 0.
+'Skip_first' is set. Not including residue ASP129 in averaging for segment 129-130, chain idx 0.
+'Skip_first' is set. Not including residue GLU130 in averaging for segment 130-131, chain idx 0.
+'Skip_first' is set. Not including residue PRO131 in averaging for segment 131-132, chain idx 0.
+'Skip_first' is set. Not including residue ILE132 in averaging for segment 132-133, chain idx 0.
+'Skip_first' is set. Not including residue THR133 in averaging for segment 133-134, chain idx 0.
+'Skip_first' is set. Not including residue SER134 in averaging for segment 134-135, chain idx 0.
+'Skip_first' is set. Not including residue PRO135 in averaging for segment 135-136, chain idx 0.
+'Skip_first' is set. Not including residue GLU136 in averaging for segment 136-137, chain idx 0.
+'Skip_first' is set. Not including residue ASP137 in averaging for segment 137-138, chain idx 0.
+'Skip_first' is set. Not including residue PHE138 in averaging for segment 138-139, chain idx 0.
+'Skip_first' is set. Not including residue ASP139 in averaging for segment 139-140, chain idx 0.
+'Skip_first' is set. Not including residue ASN140 in averaging for segment 140-141, chain idx 0.
+'Skip_first' is set. Not including residue LYS141 in averaging for segment 141-142, chain idx 0.
+'Skip_first' is set. Not including residue LYS142 in averaging for segment 142-143, chain idx 0.
+'Skip_first' is set. Not including residue ILE143 in averaging for segment 143-144, chain idx 0.
+'Skip_first' is set. Not including residue ARG144 in averaging for segment 144-145, chain idx 0.
+'Skip_first' is set. Not including residue THR145 in averaging for segment 145-146, chain idx 0.
+'Skip_first' is set. Not including residue MET146 in averaging for segment 146-147, chain idx 0.
+'Skip_first' is set. Not including residue THR147 in averaging for segment 147-148, chain idx 0.
+'Skip_first' is set. Not including residue ASN148 in averaging for segment 148-149, chain idx 0.
+'Skip_first' is set. Not including residue PRO149 in averaging for segment 149-150, chain idx 0.
+'Skip_first' is set. Not including residue LEU150 in averaging for segment 150-151, chain idx 0.
+'Skip_first' is set. Not including residue LEU151 in averaging for segment 151-152, chain idx 0.
+'Skip_first' is set. Not including residue ALA152 in averaging for segment 152-153, chain idx 0.
+'Skip_first' is set. Not including residue GLU153 in averaging for segment 153-154, chain idx 0.
+'Skip_first' is set. Not including residue THR154 in averaging for segment 154-155, chain idx 0.
+'Skip_first' is set. Not including residue TYR155 in averaging for segment 155-156, chain idx 0.
+'Skip_first' is set. Not including residue LYS156 in averaging for segment 156-157, chain idx 0.
+'Skip_first' is set. Not including residue ALA157 in averaging for segment 157-158, chain idx 0.
+'Skip_first' is set. Not including residue PHE158 in averaging for segment 158-159, chain idx 0.
+'Skip_first' is set. Not including residue GLY159 in averaging for segment 159-160, chain idx 0.
+'Skip_first' is set. Not including residue ALA160 in averaging for segment 160-161, chain idx 0.
+'Skip_first' is set. Not including residue THR161 in averaging for segment 161-162, chain idx 0.
+'Skip_first' is set. Not including residue PRO162 in averaging for segment 162-163, chain idx 0.
+'Skip_first' is set. Not including residue THR163 in averaging for segment 163-164, chain idx 0.
+'Skip_first' is set. Not including residue PRO164 in averaging for segment 164-165, chain idx 0.
+'Skip_first' is set. Not including residue LEU165 in averaging for segment 165-166, chain idx 0.
+'Skip_first' is set. Not including residue PRO166 in averaging for segment 166-167, chain idx 0.
+'Skip_first' is set. Not including residue TRP167 in averaging for segment 167-168, chain idx 0.
+'Skip_first' is set. Not including residue GLY168 in averaging for segment 168-169, chain idx 0.
+'Skip_first' is set. Not including residue GLU169 in averaging for segment 169-170, chain idx 0.
+'Skip_first' is set. Not including residue VAL170 in averaging for segment 170-171, chain idx 0.
+'Skip_first' is set. Not including residue TYR171 in averaging for segment 171-172, chain idx 0.
+'Skip_first' is set. Not including residue GLY172 in averaging for segment 172-173, chain idx 0.
+'Skip_first' is set. Not including residue GLY173 in averaging for segment 173-174, chain idx 0.
+'Skip_first' is set. Not including residue LEU174 in averaging for segment 174-175, chain idx 0.
+'Skip_first' is set. Not including residue GLN175 in averaging for segment 175-176, chain idx 0.
+'Skip_first' is set. Not including residue THR176 in averaging for segment 176-177, chain idx 0.
+'Skip_first' is set. Not including residue GLY177 in averaging for segment 177-178, chain idx 0.
+'Skip_first' is set. Not including residue ILE178 in averaging for segment 178-179, chain idx 0.
+'Skip_first' is set. Not including residue ILE179 in averaging for segment 179-180, chain idx 0.
+'Skip_first' is set. Not including residue ASP180 in averaging for segment 180-181, chain idx 0.
+'Skip_first' is set. Not including residue GLY181 in averaging for segment 181-182, chain idx 0.
+'Skip_first' is set. Not including residue GLN182 in averaging for segment 182-183, chain idx 0.
+'Skip_first' is set. Not including residue GLU183 in averaging for segment 183-184, chain idx 0.
+'Skip_first' is set. Not including residue ASN184 in averaging for segment 184-185, chain idx 0.
+'Skip_first' is set. Not including residue PRO185 in averaging for segment 185-186, chain idx 0.
+'Skip_first' is set. Not including residue ILE186 in averaging for segment 186-187, chain idx 0.
+'Skip_first' is set. Not including residue PHE187 in averaging for segment 187-188, chain idx 0.
+'Skip_first' is set. Not including residue TRP188 in averaging for segment 188-189, chain idx 0.
+'Skip_first' is set. Not including residue ILE189 in averaging for segment 189-190, chain idx 0.
+'Skip_first' is set. Not including residue GLU190 in averaging for segment 190-191, chain idx 0.
+'Skip_first' is set. Not including residue SER191 in averaging for segment 191-192, chain idx 0.
+'Skip_first' is set. Not including residue GLY192 in averaging for segment 192-193, chain idx 0.
+'Skip_first' is set. Not including residue GLY193 in averaging for segment 193-194, chain idx 0.
+'Skip_first' is set. Not including residue LEU194 in averaging for segment 194-195, chain idx 0.
+'Skip_first' is set. Not including residue TYR195 in averaging for segment 195-196, chain idx 0.
+'Skip_first' is set. Not including residue GLU196 in averaging for segment 196-197, chain idx 0.
+'Skip_first' is set. Not including residue VAL197 in averaging for segment 197-198, chain idx 0.
+'Skip_first' is set. Not including residue SER198 in averaging for segment 198-199, chain idx 0.
+'Skip_first' is set. Not including residue PRO199 in averaging for segment 199-200, chain idx 0.
+'Skip_first' is set. Not including residue ASN200 in averaging for segment 200-201, chain idx 0.
+'Skip_first' is set. Not including residue LEU201 in averaging for segment 201-202, chain idx 0.
+'Skip_first' is set. Not including residue THR202 in averaging for segment 202-203, chain idx 0.
+'Skip_first' is set. Not including residue PHE203 in averaging for segment 203-204, chain idx 0.
+'Skip_first' is set. Not including residue THR204 in averaging for segment 204-205, chain idx 0.
+'Skip_first' is set. Not including residue SER205 in averaging for segment 205-206, chain idx 0.
+'Skip_first' is set. Not including residue HIS206 in averaging for segment 206-207, chain idx 0.
+'Skip_first' is set. Not including residue GLY207 in averaging for segment 207-208, chain idx 0.
+'Skip_first' is set. Not including residue TRP208 in averaging for segment 208-209, chain idx 0.
+'Skip_first' is set. Not including residue PHE209 in averaging for segment 209-210, chain idx 0.
+'Skip_first' is set. Not including residue THR210 in averaging for segment 210-211, chain idx 0.
+'Skip_first' is set. Not including residue THR211 in averaging for segment 211-212, chain idx 0.
+'Skip_first' is set. Not including residue ALA212 in averaging for segment 212-213, chain idx 0.
+'Skip_first' is set. Not including residue MET213 in averaging for segment 213-214, chain idx 0.
+'Skip_first' is set. Not including residue MET214 in averaging for segment 214-215, chain idx 0.
+'Skip_first' is set. Not including residue ALA215 in averaging for segment 215-216, chain idx 0.
+'Skip_first' is set. Not including residue ASN216 in averaging for segment 216-217, chain idx 0.
+'Skip_first' is set. Not including residue GLN217 in averaging for segment 217-218, chain idx 0.
+'Skip_first' is set. Not including residue ASP218 in averaging for segment 218-219, chain idx 0.
+'Skip_first' is set. Not including residue PHE219 in averaging for segment 219-220, chain idx 0.
+'Skip_first' is set. Not including residue TYR220 in averaging for segment 220-221, chain idx 0.
+'Skip_first' is set. Not including residue GLU221 in averaging for segment 221-222, chain idx 0.
+'Skip_first' is set. Not including residue GLY222 in averaging for segment 222-223, chain idx 0.
+'Skip_first' is set. Not including residue LEU223 in averaging for segment 223-224, chain idx 0.
+'Skip_first' is set. Not including residue SER224 in averaging for segment 224-225, chain idx 0.
+'Skip_first' is set. Not including residue GLU225 in averaging for segment 225-226, chain idx 0.
+'Skip_first' is set. Not including residue GLU226 in averaging for segment 226-227, chain idx 0.
+'Skip_first' is set. Not including residue ASP227 in averaging for segment 227-228, chain idx 0.
+'Skip_first' is set. Not including residue GLN228 in averaging for segment 228-229, chain idx 0.
+'Skip_first' is set. Not including residue GLN229 in averaging for segment 229-230, chain idx 0.
+'Skip_first' is set. Not including residue LEU230 in averaging for segment 230-231, chain idx 0.
+'Skip_first' is set. Not including residue VAL231 in averaging for segment 231-232, chain idx 0.
+'Skip_first' is set. Not including residue GLN232 in averaging for segment 232-233, chain idx 0.
+'Skip_first' is set. Not including residue ASP233 in averaging for segment 233-234, chain idx 0.
+'Skip_first' is set. Not including residue ALA234 in averaging for segment 234-235, chain idx 0.
+'Skip_first' is set. Not including residue ALA235 in averaging for segment 235-236, chain idx 0.
+'Skip_first' is set. Not including residue ASP236 in averaging for segment 236-237, chain idx 0.
+'Skip_first' is set. Not including residue ALA237 in averaging for segment 237-238, chain idx 0.
+'Skip_first' is set. Not including residue ALA238 in averaging for segment 238-239, chain idx 0.
+'Skip_first' is set. Not including residue TYR239 in averaging for segment 239-240, chain idx 0.
+'Skip_first' is set. Not including residue ASP240 in averaging for segment 240-241, chain idx 0.
+'Skip_first' is set. Not including residue HIS241 in averaging for segment 241-242, chain idx 0.
+'Skip_first' is set. Not including residue THR242 in averaging for segment 242-243, chain idx 0.
+'Skip_first' is set. Not including residue ILE243 in averaging for segment 243-244, chain idx 0.
+'Skip_first' is set. Not including residue GLU244 in averaging for segment 244-245, chain idx 0.
+'Skip_first' is set. Not including residue HIS245 in averaging for segment 245-246, chain idx 0.
+'Skip_first' is set. Not including residue ILE246 in averaging for segment 246-247, chain idx 0.
+'Skip_first' is set. Not including residue LYS247 in averaging for segment 247-248, chain idx 0.
+'Skip_first' is set. Not including residue GLY248 in averaging for segment 248-249, chain idx 0.
+'Skip_first' is set. Not including residue LEU249 in averaging for segment 249-250, chain idx 0.
+'Skip_first' is set. Not including residue SER250 in averaging for segment 250-251, chain idx 0.
+'Skip_first' is set. Not including residue GLU251 in averaging for segment 251-252, chain idx 0.
+'Skip_first' is set. Not including residue GLU252 in averaging for segment 252-253, chain idx 0.
+'Skip_first' is set. Not including residue SER253 in averaging for segment 253-254, chain idx 0.
+'Skip_first' is set. Not including residue LEU254 in averaging for segment 254-255, chain idx 0.
+'Skip_first' is set. Not including residue GLU255 in averaging for segment 255-256, chain idx 0.
+'Skip_first' is set. Not including residue LYS256 in averaging for segment 256-257, chain idx 0.
+'Skip_first' is set. Not including residue ILE257 in averaging for segment 257-258, chain idx 0.
+'Skip_first' is set. Not including residue LYS258 in averaging for segment 258-259, chain idx 0.
+'Skip_first' is set. Not including residue ALA259 in averaging for segment 259-260, chain idx 0.
+'Skip_first' is set. Not including residue ALA260 in averaging for segment 260-261, chain idx 0.
+'Skip_first' is set. Not including residue SER261 in averaging for segment 261-262, chain idx 0.
+'Skip_first' is set. Not including residue ASP262 in averaging for segment 262-263, chain idx 0.
+'Skip_first' is set. Not including residue GLU263 in averaging for segment 263-264, chain idx 0.
+'Skip_first' is set. Not including residue VAL264 in averaging for segment 264-265, chain idx 0.
+'Skip_first' is set. Not including residue THR265 in averaging for segment 265-266, chain idx 0.
+'Skip_first' is set. Not including residue VAL266 in averaging for segment 266-267, chain idx 0.
+'Skip_first' is set. Not including residue THR267 in averaging for segment 267-268, chain idx 0.
+'Skip_first' is set. Not including residue ARG268 in averaging for segment 268-269, chain idx 0.
+'Skip_first' is set. Not including residue LEU269 in averaging for segment 269-270, chain idx 0.
+'Skip_first' is set. Not including residue ASN270 in averaging for segment 270-271, chain idx 0.
+'Skip_first' is set. Not including residue ASP271 in averaging for segment 271-272, chain idx 0.
+'Skip_first' is set. Not including residue GLU272 in averaging for segment 272-273, chain idx 0.
+'Skip_first' is set. Not including residue GLN273 in averaging for segment 273-274, chain idx 0.
+'Skip_first' is set. Not including residue ILE274 in averaging for segment 274-275, chain idx 0.
+'Skip_first' is set. Not including residue GLN275 in averaging for segment 275-276, chain idx 0.
+'Skip_first' is set. Not including residue ALA276 in averaging for segment 276-277, chain idx 0.
+'Skip_first' is set. Not including residue PHE277 in averaging for segment 277-278, chain idx 0.
+'Skip_first' is set. Not including residue LYS278 in averaging for segment 278-279, chain idx 0.
+'Skip_first' is set. Not including residue GLU279 in averaging for segment 279-280, chain idx 0.
+'Skip_first' is set. Not including residue ARG280 in averaging for segment 280-281, chain idx 0.
+'Skip_first' is set. Not including residue ALA281 in averaging for segment 281-282, chain idx 0.
+'Skip_first' is set. Not including residue PRO282 in averaging for segment 282-283, chain idx 0.
+'Skip_first' is set. Not including residue GLN283 in averaging for segment 283-284, chain idx 0.
+'Skip_first' is set. Not including residue VAL284 in averaging for segment 284-285, chain idx 0.
+'Skip_first' is set. Not including residue GLU285 in averaging for segment 285-286, chain idx 0.
+'Skip_first' is set. Not including residue GLU286 in averaging for segment 286-287, chain idx 0.
+'Skip_first' is set. Not including residue LYS287 in averaging for segment 287-288, chain idx 0.
+'Skip_first' is set. Not including residue PHE288 in averaging for segment 288-289, chain idx 0.
+'Skip_first' is set. Not including residue ILE289 in averaging for segment 289-290, chain idx 0.
+'Skip_first' is set. Not including residue GLU290 in averaging for segment 290-291, chain idx 0.
+'Skip_first' is set. Not including residue MET291 in averaging for segment 291-292, chain idx 0.
+'Skip_first' is set. Not including residue THR292 in averaging for segment 292-293, chain idx 0.
+'Skip_first' is set. Not including residue GLY293 in averaging for segment 293-294, chain idx 0.
+'Skip_first' is set. Not including residue GLU294 in averaging for segment 294-295, chain idx 0.
+'Skip_first' is set. Not including residue GLN295 in averaging for segment 295-296, chain idx 0.
+'Skip_first' is set. Not including residue GLY296 in averaging for segment 296-297, chain idx 0.
+'Skip_first' is set. Not including residue GLN297 in averaging for segment 297-298, chain idx 0.
+'Skip_first' is set. Not including residue GLU298 in averaging for segment 298-299, chain idx 0.
+'Skip_first' is set. Not including residue LEU299 in averaging for segment 299-300, chain idx 0.
+'Skip_first' is set. Not including residue LEU300 in averaging for segment 300-301, chain idx 0.
+'Skip_first' is set. Not including residue ASP301 in averaging for segment 301-302, chain idx 0.
+'Skip_first' is set. Not including residue GLN302 in averaging for segment 302-303, chain idx 0.
+'Skip_first' is set. Not including residue PHE303 in averaging for segment 303-304, chain idx 0.
+'Skip_first' is set. Not including residue LYS304 in averaging for segment 304-305, chain idx 0.
+'Skip_first' is set. Not including residue ALA305 in averaging for segment 305-306, chain idx 0.
+'Skip_first' is set. Not including residue ASP306 in averaging for segment 306-307, chain idx 0.
+'Skip_first' is set. Not including residue LEU307 in averaging for segment 307-308, chain idx 0.
+'Skip_first' is set. Not including residue LYS308 in averaging for segment 308-309, chain idx 0.
+'Skip_first' is set. Not including residue ALA309 in averaging for segment 309-310, chain idx 0.
+Segment averaging complete.
+Saved cache to file TeaA_all_analysis.pkl
+Available plots manually overriden for plots:  

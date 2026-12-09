@@ -1,0 +1,19 @@
+==========================================
+SLURM_JOB_ID = 7832789
+SLURM_NODELIST = cn58
+==========================================
+==========================================
+HDXer Reweighting - Noise Study
+Job: ns64s10ns4
+Job ID: 7832789
+Started at: Mon Oct 19 15:29:29 CDT 2026
+==========================================
+  Gamma: 10.0
+  Output: reweight_be_mcmin_gamma10.0/reweight_be_mcmin_gamma10.0_
+noBE 1-dataset | gamma=10.0
+  expt1=/scratch/g/fmarinelli/sbyju/HDX_systems/HDX_TeAA/noise/noisy_data/seg10/sigma_0.1/exp_4060_noscale.dat
+Contacts read
+Hbonds read
+Segments and experimental dfracs read
+Job completed successfully!
+Job finished at: Mon Oct 19 15:35:22 CDT 2026

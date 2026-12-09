@@ -6,7 +6,8 @@
 - `exp_artificial_{60_closed_40_open,40_closed_60_open}_scaled_10.dat` — 10-residue peptide deuterium fractions with simulated deuterium loss
 - `remove_segments.py` — ranks peptides by the mean absolute difference in deuterated fraction between the two datasets and removes the top 10–70% (`removed/`). The deuterium-loss data (multi-ensemble) are ranked on the scaled data; the loss-free data (conventional HDXer) are ranked on the loss-free data.
 - `state_verification_TeaA_initial_reimaged_rmsd.dat` — RMSD of each frame of the initial ensemble from the closed and open reference structures
-- Contacts/H-bonds of the initial ensemble (`Contacts_chain_0_res_*.tmp`, `Hbonds_chain_0_res_*.tmp`) and intrinsic rates (`TeaA_all_Intrinsic_rates.dat`) — deposited separately on Zenodo
+- `calc_hdx/calc_hdx_combined.tar.gz` — per-frame contacts and H-bonds of the initial ensemble (`Contacts_chain_0_res_*.tmp`, `Hbonds_chain_0_res_*.tmp`) and intrinsic rates (`TeaA_all_Intrinsic_rates.dat`)
+- `calc_hdx/{run.slurm,calc_hdx.py,TeaA_ref_closed_state.pdb,TeaA_byresidue_segments.dat,TeaA_all_HDX_analysis.log}` — calc_hdx run that made them from the initial-ensemble trajectory `TeaA_initial_reimaged.xtc` (deposited separately on Zenodo)
 
 ## Run
 
@@ -14,8 +15,9 @@
 
        python3 inputs/remove_segments.py
 
-2. Reweight (`reweighting/`, γ = 100). Install multiHDXer (released separately) in a conda env named `MULTIHDXER_ENV`. Set `trajfolders` and `ratefile` in each `run.slurm` to your copies of the files, then:
+2. Reweight (`reweighting/`, γ = 100). Install multiHDXer (released separately) in a conda env named `MULTIHDXER_ENV`, then:
 
+       tar -xzf inputs/calc_hdx/calc_hdx_combined.tar.gz -C inputs/calc_hdx
        bash reweighting/submit_all.bash
 
    | Run directory | Method | Data |

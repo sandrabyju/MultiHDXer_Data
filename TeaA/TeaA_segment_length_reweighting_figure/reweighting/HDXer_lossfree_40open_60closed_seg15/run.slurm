@@ -8,8 +8,8 @@
 source ~/miniconda3/etc/profile.d/conda.sh
 conda activate MULTIHDXER_ENV
 
-trajfolders="/scratch/g/fmarinelli/sbyju/HDX_systems/HDX_TeAA/generate_artificial_data/calc_hdx_all/"
-ratefile="/scratch/g/fmarinelli/sbyju/HDX_systems/HDX_TeAA/generate_artificial_data/calc_hdx_all/TeaA_all_Intrinsic_rates.dat"
+trajfolders="../../inputs/calc_hdx/calc_hdx_combined/"
+ratefile="../../inputs/calc_hdx/calc_hdx_combined/TeaA_all_Intrinsic_rates.dat"
 exptfile1="../../inputs/segments/exp_artificial_60_closed_40_open_15.dat"
 
 gamma=100.0

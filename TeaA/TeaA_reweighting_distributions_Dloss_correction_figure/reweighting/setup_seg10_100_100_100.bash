@@ -7,9 +7,9 @@
 set -euo pipefail
 
 ROOT="/scratch/g/fmarinelli/sbyju/HDX_systems/HDX_TeAA/test_HDXer_N/seg10_100_100_100"
-SEGDIR="${ROOT}/generate_segment"
-TRAJ="/scratch/g/fmarinelli/sbyju/HDX_systems/HDX_TeAA/generate_artificial_data/calc_hdx_all/"
-RATES="/scratch/g/fmarinelli/sbyju/HDX_systems/HDX_TeAA/generate_artificial_data/calc_hdx_all/TeaA_all_Intrinsic_rates.dat"
+SEGDIR="../../inputs"
+TRAJ="../../inputs/calc_hdx/calc_hdx_combined/"
+RATES="../../inputs/calc_hdx/calc_hdx_combined/TeaA_all_Intrinsic_rates.dat"
 SEG=10
 GAMMAS="0.1 1.0 10.0 100.0 200.0 1000.0"
 STATES=(closed open intermediate)

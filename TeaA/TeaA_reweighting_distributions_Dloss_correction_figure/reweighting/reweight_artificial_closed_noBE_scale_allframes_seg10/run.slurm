@@ -13,9 +13,9 @@ echo "Job ID: $SLURM_JOB_ID"
 echo "Started at: $(date)"
 echo "=========================================="
 
-trajfolders="/scratch/g/fmarinelli/sbyju/HDX_systems/HDX_TeAA/generate_artificial_data/calc_hdx_all/"
-exptfile1="/scratch/g/fmarinelli/sbyju/HDX_systems/HDX_TeAA/test_HDXer_N/seg10_100_100_100/generate_segment/exp_artificial_100_closed_scaled_10.dat"
-ratefile="/scratch/g/fmarinelli/sbyju/HDX_systems/HDX_TeAA/generate_artificial_data/calc_hdx_all/TeaA_all_Intrinsic_rates.dat"
+trajfolders="../../inputs/calc_hdx/calc_hdx_combined/"
+exptfile1="../../inputs/exp_artificial_100_closed_scaled_10.dat"
+ratefile="../../inputs/calc_hdx/calc_hdx_combined/TeaA_all_Intrinsic_rates.dat"
 
 gamma=${GAMMA:?GAMMA not set}
 baserate=0.001
